@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Daily Expense App</title>
+</head>
+
+<body>
+
+<h2>Add Expense</h2>
+
+<form id="expenseForm">
+
+    <input type="number" id="amount" placeholder="Amount" required>
+
+    <input type="text" id="description" placeholder="Description" required>
+
+    <select id="category">
+        <option>Food</option>
+        <option>Petrol</option>
+        <option>Salary</option>
+    </select>
+
+    <button>Add Expense</button>
+
+</form>
+
+<h2>Expenses</h2>
+
+<table border="1">
+
+    <thead>
+    <tr>
+        <th>Amount</th>
+        <th>Description</th>
+        <th>Category</th>
+        <th>Action</th>
+    </tr>
+    </thead>
+
+    <tbody id="expenseTable"></tbody>
+
+</table>
+
+<script src="script.js"></script>
+
+</body>
+</html>
